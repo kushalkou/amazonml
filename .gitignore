@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Datasets
+dataset/
+student_resource/dataset/
+images/
+
+# Model/Data Files
+*.csv
+*.pkl
+*.zip
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.jpg
+*.jpeg
+
+# Training Artifacts
+catboost_info/
+
+# Outputs
+test_out*
+submission*
